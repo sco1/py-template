@@ -14,13 +14,12 @@ classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
     "Typing :: Typed",
 ]
 
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 dependencies = [
 ]
 
@@ -41,7 +40,6 @@ dev = [
     "mypy~=2.1",
     "pre-commit~=4.0",
     "pytest~=9.0",
-    "pytest-check~=3.0",
     "pytest-cov~=7.0",
     "pytest-randomly~=5.0",
     "ruff~=0.16",
@@ -85,5 +83,5 @@ module-name = "py_template"
 module-root = ""
 
 [build-system]
-requires = ["uv_build>=0.12.9,<0.13"]
+requires = ["uv_build>=0.13.7,<0.14"]
 build-backend = "uv_build"
